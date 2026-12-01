@@ -1,0 +1,2 @@
+CS学习(主要是cpp与python)的自学之路
+其中主要是写cpp与python的算法题目
